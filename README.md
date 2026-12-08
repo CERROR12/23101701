@@ -9,7 +9,7 @@
 # 🎯 VR 사격 훈련장 (VR Shooting Range)
 
 - **개발 환경:** Unity 6 (6000.x) / XR Interaction Toolkit / Universal Render Pipeline (URP)
-- **개발자:** [학과 / 학번 / 이름]
+- **개발자:** [가상현실학과 / 23101701 / 장준혁]
 
 ---
 
