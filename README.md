@@ -55,6 +55,6 @@ VR 환경에서 실제 총기를 파지하고 조준·격발하는 몰입형 사
 ## 4. 개발 과정에서의 트러블슈팅 (AI 협업 기록)
 1. **Input System 충돌 해결:** 에셋 내장 `SimpleShoot.cs`의 구버전 `UnityEngine.Input` 호출 오류를 VR 환경에 맞춰 `New Input System` 및 `XR Grab Interactable` 상태 체크 구조로 리팩토링했습니다.
 2. **히트박스 중복 판정 개선:** 몸통 `Sphere Collider`가 턱밑까지 덮어 헤드샷을 가로채던 문제를 몸통 전용 `Capsule Collider` 축소 및 머리 `Sphere Collider` 위치 보정으로 해결했습니다.
-3.  플레이 영상 링크
+3.  플레이 영상 링크 https://drive.google.com/file/d/1F9O9QmYUhV3cqkgqUTGvZxxkBUl0zxkc/view?usp=sharing
 4.  ai 대화 링크 https://share.gemini.google/TDkea3TzwWfj
 
